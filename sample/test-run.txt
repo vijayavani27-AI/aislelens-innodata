@@ -1,0 +1,8 @@
+test_constant_answer_fails_counterfactual_pair (test_aislelens.FactoryTests.test_constant_answer_fails_counterfactual_pair) ... ok
+test_rejects_moved_marker_even_when_hash_is_updated (test_aislelens.FactoryTests.test_rejects_moved_marker_even_when_hash_is_updated) ... ok
+test_reproducible_pairs_on_multiple_seeds (test_aislelens.FactoryTests.test_reproducible_pairs_on_multiple_seeds) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.715s
+
+OK

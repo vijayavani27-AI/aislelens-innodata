@@ -1,0 +1,191 @@
+{
+  "model": "blind",
+  "correct": 7,
+  "total": 24,
+  "both_pair_members_correct": 0,
+  "pairs": 12,
+  "by_kind": {
+    "reachability": {
+      "correct": 4,
+      "total": 8
+    },
+    "checkpoint": {
+      "correct": 3,
+      "total": 8
+    },
+    "shortest": {
+      "correct": 0,
+      "total": 8
+    }
+  },
+  "details": [
+    {
+      "id": "map-1ee34dc43b048a8b",
+      "kind": "reachability",
+      "answer": "NO",
+      "prediction": "YES",
+      "correct": false
+    },
+    {
+      "id": "map-e10b1a477faeb748",
+      "kind": "checkpoint",
+      "answer": "5",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-c1a6423b9f64eeed",
+      "kind": "shortest",
+      "answer": "6",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-d86a646059a1120e",
+      "kind": "shortest",
+      "answer": "3",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-8498e113b227462c",
+      "kind": "reachability",
+      "answer": "YES",
+      "prediction": "YES",
+      "correct": true
+    },
+    {
+      "id": "map-1fdd980a45f18619",
+      "kind": "checkpoint",
+      "answer": "16",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-ebd14d2c75b27455",
+      "kind": "checkpoint",
+      "answer": "26",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-72ecf16ec8a723e9",
+      "kind": "checkpoint",
+      "answer": "15",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-20733f6d0d6a05b3",
+      "kind": "shortest",
+      "answer": "11",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-5e368127cca1b45c",
+      "kind": "checkpoint",
+      "answer": "UNREACHABLE",
+      "prediction": "UNREACHABLE",
+      "correct": true
+    },
+    {
+      "id": "map-c8120a8e78308930",
+      "kind": "shortest",
+      "answer": "16",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-a01ac9927f9d3e64",
+      "kind": "shortest",
+      "answer": "10",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-bfa016c2c09cb506",
+      "kind": "checkpoint",
+      "answer": "13",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-405bfdc94e7ed827",
+      "kind": "reachability",
+      "answer": "YES",
+      "prediction": "YES",
+      "correct": true
+    },
+    {
+      "id": "map-7f53a88e4efc8248",
+      "kind": "checkpoint",
+      "answer": "UNREACHABLE",
+      "prediction": "UNREACHABLE",
+      "correct": true
+    },
+    {
+      "id": "map-ec24a3c5c754108f",
+      "kind": "reachability",
+      "answer": "YES",
+      "prediction": "YES",
+      "correct": true
+    },
+    {
+      "id": "map-43d88870f81dbaa1",
+      "kind": "shortest",
+      "answer": "8",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-3b4206c5085b15fb",
+      "kind": "reachability",
+      "answer": "YES",
+      "prediction": "YES",
+      "correct": true
+    },
+    {
+      "id": "map-b4fb0eb949c13de7",
+      "kind": "reachability",
+      "answer": "NO",
+      "prediction": "YES",
+      "correct": false
+    },
+    {
+      "id": "map-1bb43332d8e7012f",
+      "kind": "shortest",
+      "answer": "5",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-04cc3ede6fac1673",
+      "kind": "checkpoint",
+      "answer": "UNREACHABLE",
+      "prediction": "UNREACHABLE",
+      "correct": true
+    },
+    {
+      "id": "map-43ef20162c9b662e",
+      "kind": "shortest",
+      "answer": "13",
+      "prediction": "UNREACHABLE",
+      "correct": false
+    },
+    {
+      "id": "map-f53d4330cdda24ba",
+      "kind": "reachability",
+      "answer": "NO",
+      "prediction": "YES",
+      "correct": false
+    },
+    {
+      "id": "map-f4188f3f8a14be62",
+      "kind": "reachability",
+      "answer": "NO",
+      "prediction": "YES",
+      "correct": false
+    }
+  ]
+}
